@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 · 廢土機甲：無盡</title>
+<style>
+  :root{--bg:#12141a;--card:#1b1f27;--txt:#e9e4d8;--dim:#a8a29a;--acc:#e8734a;--line:#2b303a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:48px 22px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:30px}
+  h1{font-size:30px;margin:0 0 8px}
+  .sub{color:var(--dim);font-size:14px}
+  h2{font-size:21px;margin:38px 0 10px;color:var(--acc)}
+  h3{font-size:17px;margin:22px 0 6px}
+  p,li{color:var(--txt)}
+  li{margin:4px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+  th{background:#232833;color:var(--dim);font-weight:600}
+  code{background:#232833;padding:2px 6px;border-radius:6px;font-size:14px}
+  a{color:var(--acc)}
+  .en{margin-top:64px;border-top:1px solid var(--line);padding-top:34px}
+  .en h2{color:#8ab4d8}
+  .todo{background:#3a2b1c;border:1px dashed #a8763f;border-radius:8px;padding:1px 8px;color:#f0c48a;font-size:14px}
+  footer{margin-top:56px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>隱私權政策</h1>
+  <div class="sub">廢土機甲：無盡（Rust Mech: Endless）</div>
+  <div class="sub">版本 1.1（含廣告）　·　生效日：2026-12-07</div>
+</header>
+
+<div class="card">
+  <strong>一句話總結：</strong>這是一款單機離線遊戲，我們<strong>不收集你的個人身分資料、不需要註冊、也沒有存放你資料的伺服器</strong>。
+  遊戲進度只存在你的手機裡；付款由 Google Play 處理；廣告由 Google AdMob 投放，會使用你的<strong>廣告 ID</strong>，
+  你可以隨時在遊戲內的「廣告隱私設定」變更或撤回同意。
+</div>
+
+<h2>1. 我們是誰</h2>
+<p>本遊戲由 <strong>茶包</strong>（以下稱「我們」）開發與發行。隱私相關聯絡：
+<a href="mailto:teabag.hsu@gmail.com">teabag.hsu@gmail.com</a>。</p>
+
+<h2>2. 我們收集哪些資料</h2>
+<table>
+  <tr><th>資料類型</th><th>是否收集</th><th>用途與說明</th></tr>
+  <tr><td>姓名、電子郵件、電話</td><td>否</td><td>遊戲無需註冊或登入</td></tr>
+  <tr><td>精確位置（GPS）</td><td>否</td><td>未使用定位權限</td></tr>
+  <tr><td>通訊錄、相片、麥克風、相機</td><td>否</td><td>未要求相關權限</td></tr>
+  <tr><td><strong>廣告 ID（AD_ID）</strong></td><td><strong>是</strong></td><td>僅供 Google AdMob 投放與衡量廣告；你可於系統或遊戲內設定重設／刪除</td></tr>
+  <tr><td>裝置與連線基本資訊</td><td>由 AdMob 取得</td><td>裝置型號、作業系統版本、語言、IP 位址、粗略地區；用於廣告投放、頻率控制與防詐</td></tr>
+  <tr><td>廣告互動紀錄</td><td>由 AdMob 取得</td><td>曝光、點擊、觀看完成等事件，用於成效衡量與發放獎勵</td></tr>
+  <tr><td>遊戲進度</td><td>僅存本機</td><td>存在 App 私有目錄，不會上傳給我們</td></tr>
+  <tr><td>購買紀錄</td><td>由 Google 處理</td><td>我們僅收到「是否已訂閱／已購買」，不含付款資訊</td></tr>
+</table>
+<p>我們<strong>不會</strong>取得你的姓名、地址、電話、Email 或完整付款資料，也<strong>不會</strong>將上述資料與廣告 ID 結合以識別你的真實身分。</p>
+
+<h2>3. 存在你手機裡的資料</h2>
+<p>遊戲在你的裝置私有空間寫入存檔 <code>save.json</code>，內容包含：章節與波次、金幣／零件／核心、機甲等級、武器背包、
+詞條、塗裝、編隊順序、音效與顯示設定、當日遊玩秒數與試玩狀態。</p>
+<p>這些資料<strong>只存在你的裝置</strong>；解除安裝或於系統設定清除 App 儲存空間即會刪除，我們無法讀取也無法復原。</p>
+
+<h2>4. 應用程式內購買</h2>
+<ul>
+  <li>訂閱與付費項目一律透過 <strong>Google Play 帳務（Google Play Billing）</strong> 完成。</li>
+  <li>付款方式與帳單資訊由 Google 處理，<strong>我們不會接觸、也不會儲存</strong>。</li>
+  <li>退款與取消訂閱請透過 Google Play 帳號頁面辦理。</li>
+  <li>Google 的資料處理方式見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</li>
+</ul>
+
+<h2>5. 廣告（Google AdMob）</h2>
+<p>本遊戲使用 <strong>Google AdMob</strong> 提供橫幅／激勵影片等廣告。廣告 SDK 可能取得廣告 ID、裝置與連線資訊、
+粗略地區與廣告互動紀錄，用於：投放廣告、限制重複曝光、衡量成效、發放觀看獎勵與防止無效流量。</p>
+
+<h3>5.1 個人化與非個人化廣告</h3>
+<ul>
+  <li>在需要的地區（歐洲經濟區、英國、瑞士），首次啟動時會顯示 <strong>Google UMP 同意視窗</strong>，由你決定是否同意個人化廣告。</li>
+  <li>你可隨時在遊戲內 <strong>「設定 → 廣告隱私設定」</strong> 重新開啟該視窗，變更或撤回同意。</li>
+  <li>若你不同意個人化廣告，仍會看到廣告，但內容與你的興趣無關（非個人化廣告，僅依粗略地區與裝置資訊）。</li>
+  <li>你可於 Android 系統設定 → Google → 廣告，重設或刪除廣告 ID，或關閉個人化廣告。</li>
+</ul>
+
+<h3>5.2 激勵影片</h3>
+<p>本遊戲提供「觀看廣告換取遊戲內時長」等自願性選項，只有在你主動點擊並完成觀看後才會發放獎勵；不觀看不會影響基本遊玩。</p>
+
+<h2>6. 網路連線</h2>
+<p>戰鬥、改裝、圖鑑等主體玩法可完全離線進行。需要連線的情況僅有：</p>
+<ul>
+  <li>載入與播放廣告（含激勵影片）；</li>
+  <li>進行或驗證 Google Play 內購與訂閱狀態；</li>
+  <li>作業系統與 Google Play 服務自身的更新與驗證。</li>
+</ul>
+
+<h2>7. 第三方服務</h2>
+<table>
+  <tr><th>服務提供者</th><th>用途</th><th>可能處理的資料</th><th>政策連結</th></tr>
+  <tr><td>Google AdMob（Google LLC）</td><td>廣告投放、成效衡量、獎勵發放</td><td>廣告 ID、裝置與連線資訊、粗略地區、廣告互動</td>
+      <td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">廣告與隱私</a></td></tr>
+  <tr><td>Google Play 帳務（Google LLC）</td><td>訂閱與付款處理</td><td>交易狀態（不含卡號）</td>
+      <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">隱私權政策</a></td></tr>
+  <tr><td>Google Play 服務</td><td>安裝、更新、授權驗證</td><td>由 Google 依其政策處理</td>
+      <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">隱私權政策</a></td></tr>
+</table>
+<p>除上述服務外，本遊戲<strong>不含其他廣告聯播網、分析 SDK 或追蹤工具</strong>。</p>
+
+<h2>8. 兒童與青少年</h2>
+<p>本遊戲並非專門為兒童設計（Play 商店目標對象未包含 13 歲以下）。我們不會主動向兒童收集個人資料；
+若帳號被歸類為兒童使用者，我們會依 AdMob 政策<strong>不投放個人化廣告</strong>。
+家長可使用 Google Play 家庭功能管理購買與廣告設定。</p>
+
+<h2>9. 你的權利</h2>
+<ul>
+  <li><strong>查詢／更正</strong>：遊戲資料都在你的裝置，可直接在遊戲內查看與修改。</li>
+  <li><strong>刪除</strong>：解除安裝 App 或清除其儲存空間，即刪除全部本機資料。</li>
+  <li><strong>撤回廣告同意</strong>：設定 → 廣告隱私設定；或系統設定中重設／刪除廣告 ID。</li>
+  <li><strong>取消訂閱</strong>：Google Play → 付款與訂閱。</li>
+</ul>
+<p>若你位於歐洲經濟區、英國、瑞士、加州等地區並享有額外權利（GDPR／CCPA 等），可來信行使；由於我們不持有可識別你身分的資料，
+多數請求可透過上述方式直接完成。</p>
+
+<h2>10. 資料安全與保存</h2>
+<p>本機存檔位於 Android App 私有目錄，其他 App 無法讀取。我們沒有儲存玩家資料的伺服器。
+廣告與交易資料由 Google 依其政策保存與保護。若你的裝置已 root 或你自行匯出存檔，該份資料的保管由你負責。</p>
+
+<h2>11. 政策變更</h2>
+<p>若未來新增需要網路的服務（例如雲端存檔、排行榜、其他廣告聯播網），我們會先更新本政策並於遊戲內或商店說明中告知；
+涉及新類型的資料處理時，會重新取得你的同意。本頁頂部標示版本與生效日。</p>
+
+<h2>12. 聯絡我們</h2>
+<p>隱私問題、廣告同意或資料請求：<a href="mailto:teabag.hsu@gmail.com">teabag.hsu@gmail.com</a>（通常 3–7 個工作天回覆）。</p>
+
+<!-- ================= English ================= -->
+<div class="en">
+<h1 style="font-size:26px">Privacy Policy</h1>
+<div class="sub">Rust Mech: Endless　·　Version 1.1 (with ads)</div>
+
+<p><strong>Summary:</strong> This is an offline single-player game. We do not collect your identity data, require no account, and keep no
+server holding your data. Progress stays on your device. Payments are handled by Google Play. Ads are served by Google AdMob, which
+uses your <strong>advertising ID</strong>; you can change or withdraw consent anytime via in-game “Ad privacy settings”.</p>
+
+<h2>What we collect</h2>
+<p>We collect no name, email, phone number, precise location, contacts, photos, camera or microphone data.</p>
+<table>
+  <tr><th>Data</th><th>Collected</th><th>Purpose</th></tr>
+  <tr><td>Advertising ID (AD_ID)</td><td><strong>Yes</strong></td><td>Ad delivery and measurement via Google AdMob; resettable/deletable by you</td></tr>
+  <tr><td>Device &amp; connection basics</td><td>By AdMob</td><td>Device model, OS version, language, IP address, coarse region — for delivery, frequency capping, fraud prevention</td></tr>
+  <tr><td>Ad interaction events</td><td>By AdMob</td><td>Impressions, clicks, completion — measurement and rewarding</td></tr>
+  <tr><td>Game progress</td><td>Local only</td><td>Stored in app-private storage; never uploaded to us</td></tr>
+  <tr><td>Purchase status</td><td>By Google</td><td>We only receive whether a subscription/purchase is active</td></tr>
+</table>
+
+<h2>Local data on your device</h2>
+<p>A save file (<code>save.json</code>) holds chapters, waves, currencies, mech levels, weapons, traits, skins, team order, settings and
+daily play-time state. It never leaves your device. Uninstalling the app or clearing its storage deletes it permanently.</p>
+
+<h2>In-app purchases</h2>
+<p>Processed by <strong>Google Play Billing</strong>. Google handles your payment details; we never receive them. Refunds and cancellations
+go through your Google Play account. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+<h2>Advertising (Google AdMob)</h2>
+<p>The game uses Google AdMob for banner and rewarded ads. The SDK may access your advertising ID, device and connection information,
+coarse region and ad interaction events for delivery, frequency capping, measurement, rewarding and invalid-traffic prevention.</p>
+<ul>
+  <li>Where required (EEA, UK, Switzerland), a <strong>Google UMP consent dialog</strong> appears at first launch.</li>
+  <li>You can reopen it anytime via <strong>Settings → Ad privacy settings</strong> in game.</li>
+  <li>If you decline personalised ads, you will still see ads, but they are non-personalised (coarse region and device info only).</li>
+  <li>You can reset or delete your advertising ID in Android Settings → Google → Ads.</li>
+  <li>Rewarded ads are strictly opt-in: rewards are granted only after you choose to watch a video to completion.</li>
+</ul>
+
+<h2>Network access</h2>
+<p>Core gameplay is fully offline. Network is used only for loading/showing ads, completing or verifying Google Play purchases, and OS/Play
+services updates.</p>
+
+<h2>Third parties</h2>
+<p><strong>Google AdMob</strong> (ads: advertising ID, device/connection info, coarse region, ad events — see
+<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Ads &amp; Privacy</a>),
+<strong>Google Play Billing</strong> (purchase processing) and <strong>Google Play services</strong>. No other ad networks, analytics or
+tracking SDKs are included.</p>
+
+<h2>Children</h2>
+<p>The game is not directed to children under 13. We do not knowingly collect children's data, and for accounts treated as child users we
+do not serve personalised ads, in line with AdMob policy.</p>
+
+<h2>Your rights</h2>
+<p>Review/change data in game; delete it by uninstalling or clearing storage; withdraw ad consent via in-game settings or by resetting the
+advertising ID; cancel subscriptions in Google Play. EEA/UK/Swiss/California residents may contact us for additional rights.</p>
+
+<h2>Security &amp; retention</h2>
+<p>Local saves are in app-private storage. We operate no server holding player data. Ad and transaction data are retained and protected by
+Google under its policies.</p>
+
+<h2>Changes</h2>
+<p>If future versions add online features or additional ad networks, we will update this policy and, where a new type of processing is
+involved, obtain your consent again.</p>
+
+<h2>Contact</h2>
+<p>Developer: 茶包 (Teabao)　·　Email: <a href="mailto:teabag.hsu@gmail.com">teabag.hsu@gmail.com</a></p>
+</div>
+
+<footer>
+  廢土機甲：無盡 · Rust Mech: Endless　|　本政策最後更新：2026-12-07
+</footer>
+
+</div>
+</body>
+</html>
